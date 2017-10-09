@@ -1,13 +1,22 @@
 # Short Name
 
+Perform a Machine Learning exercise
 
 # Short Description
 
+Perform a Machine Learning exercise on IBM Data Science Experience using Apache System ML.
+
 # Offering Type
+
+Cognitive
 
 # Introduction
 
+For application developers and other stakeholders who wish to utilize the power of Data Science quickly and effectively to solve machine learning problems using Apache SystemML. This journey utilizes Jupyter Notebooks running in the IBM Data Science Experience (DSX) to perform a Machine Learning exercise.
+
 # Authors
+
+By Arvind Surve and [Rich Hagarty](https://developer.ibm.com/code/advocates/rich.hagarty/)
 
 # Code
 
