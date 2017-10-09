@@ -16,7 +16,7 @@ For application developers and other stakeholders who wish to utilize the power 
 
 # Authors
 
-By Arvind Surve and [Rich Hagarty](https://developer.ibm.com/code/advocates/rich.hagarty/)
+By [Arvind Surve](https://github.com/asurve) and [Rich Hagarty](https://developer.ibm.com/code/advocates/rich.hagarty/)
 
 # Code
 
