@@ -8,7 +8,7 @@ Perform a Machine Learning exercise on IBM Data Science Experience using Apache 
 
 # Offering Type
 
-Cognitive
+Cognitive and Data Analytics
 
 # Introduction
 
