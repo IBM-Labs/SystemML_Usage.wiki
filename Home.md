@@ -58,6 +58,9 @@ The intended audience for this journey is both application developers and other 
 
 # Blog
 
+COMING!!!
 
 # Links
+
+[![](What is Apache SystemML?)](https://www.youtube.com/watch?v=hJfubEYDiQ8&t=428s)
 
