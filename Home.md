@@ -58,7 +58,7 @@ The intended audience for this journey is both application developers and other 
 
 # Blog
 
-COMING!!!
+* https://developer.ibm.com/code/?p=23477&preview=true
 
 # Links
 
