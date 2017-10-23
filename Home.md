@@ -46,6 +46,11 @@ The intended audience for this journey is both application developers and other 
 
 ![](https://github.com/IBM/SystemML_Usage/blob/master/doc/source/images/architecture.png)
 
+1. Load the provided notebook onto the IBM Data Science Experience platform.
+2. The notebook interacts with an Apache Spark instance.
+3. A sample big data dataset is loaded into the Jupyter Notebook.
+4. To perform machine learning, Apache SystemML is used atop Apache Spark.
+
 # Included components
 
 * [IBM Data Science Experience](https://www.ibm.com/bs-en/marketplace/data-science-experience): Analyze data using RStudio, Jupyter, and Python in a configured, collaborative environment that includes IBM value-adds, such as managed Spark.
