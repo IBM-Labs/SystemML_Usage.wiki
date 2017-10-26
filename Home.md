@@ -66,6 +66,7 @@ The intended audience for this journey is both application developers and other 
 
 # Links
 
+* [SystemML programming primer](https://developer.ibm.com/open/2016/05/24/apache-systemml-programming-primer/)
 * [What is Apache SystemML? @ Meetup](https://www.youtube.com/watch?v=hJfubEYDiQ8&t=428s)
 * [SystemML Intro](http://cleverowl.uk/2016/05/30/systemml-introduction-and-demo/)
 * [Machine Learning Framework Survey](https://www.microway.com/hpc-tech-tips/deep-learning-frameworks-survey-tensorflow-torch-theano-caffe-neon-ibm-machine-learning-stack/)
